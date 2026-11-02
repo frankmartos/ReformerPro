@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Logo del Desarrollador (Frank Martos) -->
-<img src="./logo-frank.jpg" alt="Logo Frank Martos" width="100px" style="border-radius: 50%;" />
+<img src="./logo_Frank_Martos.jpg" alt="Logo Frank Martos" width="100px" style="border-radius: 50%;" />
 
 ### **Frank Martos**
 *Desarrollador de apps*
@@ -9,7 +9,7 @@
 <br>
 
 <!-- Logo de ReformerPro -->
-<img src="./logo-reformerpro.png" alt="Logo ReformerPro" width="130px" style="border-radius: 15px;" />
+<img src="./logo_ReformerPro.png" alt="Logo ReformerPro" width="130px" style="border-radius: 15px;" />
 
 # ReformerPro
 **App de empresas de reformas**
