@@ -12,7 +12,7 @@
 <img src="./logo_ReformerPro.png" alt="Logo ReformerPro" width="130px" style="border-radius: 15px;" />
 
 # ReformerPro
-**App de empresas de reformas**
+**App de presupuestos para empresas de reformas y construcciones**
 
 </div>
 
