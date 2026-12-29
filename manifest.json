@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "ReformerPro",
+  "short_name": "ReformerPro",
+  "description": "Generador profesional de presupuestos para reformas y obras",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#1e3a8a",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
